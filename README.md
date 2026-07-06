@@ -4,7 +4,7 @@
 
 **`CleanAgent`** 是一款基于大语言模型（LLM）多智能体的数据标准化自动化工具。你只需上传需要标准化的数据表格，**`CleanAgent`** 就会自动完成数据质量分析、列类型识别和数据清洗，最终返回标准化后的整洁表格。
 
-本项目基于 SFU 数据库实验室的学术成果，原论文 *CleanAgent: Automating Data Standardization with LLM-based Agents* 发表于 arXiv。
+本项目基于cleanAgent二次开发
 
 > **🔧 二次开发说明：** 本版本已进行以下改造：
 > - 将底层 LLM 从 OpenAI GPT-4o 更换为 **DeepSeek** 大模型
