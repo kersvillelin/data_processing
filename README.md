@@ -19,12 +19,9 @@
 
 请按以下步骤运行 **`CleanAgent`**：
 
+创建.env文件（DEEPSEEK_API_KEY="你的DeepSeek_API_Key"）填入DeepSeek密钥
+
 ```shell
-git clone https://github.com/sfu-db/CleanAgent
-cd CleanAgent
-conda create -n cleanagent python=3.10.6
-conda activate cleanagent
-export DEEPSEEK_API_KEY="你的DeepSeek_API_Key"
 pip install -r requirements.txt
 chainlit run main.py
 ```
