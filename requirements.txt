@@ -1,0 +1,7 @@
+chainlit>=1.0.200
+pyautogen
+python-decouple
+pandas
+tabulate
+openpyxl
+xlrd
