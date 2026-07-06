@@ -52,22 +52,3 @@ chainlit run main.py
 | lat_long | 经纬度坐标清洗 |
 | address | 物理地址标准化 |
 | text | 通用文本清洗 |
-
-### 演示
-
-你可以观看以下 4 分钟演示视频了解如何使用 **`CleanAgent`**：
-
-<a href="https://youtu.be/fSYXVM6qeqM"><img src="assets/git_page.png"/></a>
-
-### 引用
-
-如果你认为 **`CleanAgent`** 对你的研究有帮助，请考虑引用我们的论文：
-
-```bibtex
-@article{qi2024cleanagent,
-  title={CleanAgent: Automating data standardization with LLM-based agents},
-  author={Qi, Danrui and Miao, Zhengjie and Wang, Jiannan},
-  journal={arXiv preprint arXiv:2403.08291},
-  year={2024}
-}
-```
